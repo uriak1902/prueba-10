@@ -28,3 +28,8 @@ color:white
         width:50%;
     }
 )
+@media (max-width=500px)(
+    .contendor{
+        width:50%;
+    }
+)
